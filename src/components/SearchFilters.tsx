@@ -1,18 +1,19 @@
+
 "use client";
 
-import { FormEvent, useState } from "react";
+import { useState } from "react";
 
 export default function SearchFilters() {
   const [propertyType, setPropertyType] = useState("");
   const [priceRange, setPriceRange] = useState("");
+  const [message, setMessage] = useState("");
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    console.log("Search submitted:", {
-      propertyType,
-      priceRange,
-    });
+    setMessage(
+      `Search submitted. Property type: ${propertyType || "Any"}. Price range: ${priceRange || "Any"}.`
+    );
   };
 
   return (
@@ -72,6 +73,10 @@ export default function SearchFilters() {
       >
         Search properties
       </button>
+
+      <p role="status" aria-live="polite" className="mt-3 text-sm">
+        {message}
+      </p>
     </form>
   );
 }

@@ -1,0 +1,69 @@
+
+LAB 3 - SYNTHETIC PROPERTY SOURCE NOTES
+
+All properties and sponsors below are fictional and created for academic testing.
+
+Property 1:
+ID: PROP-001
+Street: 123 Maple Street
+City: Los Angeles
+State: CA
+ZIP: 90032
+Price: 685000
+Bedrooms: 3
+Bathrooms: 2
+Square feet: 1850
+Amenities: Garage, patio, central air
+Sponsors: SPONSOR-001
+
+Property 2:
+ID: PROP-002
+Street: 456 Oak Avenue
+City: Pasadena
+State: CA
+ZIP: 91101
+Price: 525000
+Bedrooms: 2
+Bathrooms: 2
+Square feet: 1100
+Amenities: Balcony, laundry, parking
+Sponsors: SPONSOR-002
+
+Property 3:
+ID: PROP-003
+Street: 789 Pine Road
+City: Glendale
+State: CA
+ZIP: 91203
+Price: 745000
+Bedrooms: 4
+Bathrooms: 3
+Square feet: 2200
+Amenities: Garden, fireplace, garage
+Sponsors: SPONSOR-001, SPONSOR-003
+
+Property 4:
+ID: PROP-004
+Street: 321 Cedar Lane
+City: Burbank
+State: CA
+ZIP: 91501
+Price: 610000
+Bedrooms: 3
+Bathrooms: 2.5
+Square feet: 1600
+Amenities: Pool, patio, smart thermostat
+Sponsors: SPONSOR-002
+
+Property 5:
+ID: PROP-005
+Street: 654 Birch Drive
+City: Alhambra
+State: CA
+ZIP: 91801
+Price: 480000
+Bedrooms: 2
+Bathrooms: 1
+Square feet: 950
+Amenities: Updated kitchen, laundry
+Sponsors: SPONSOR-003

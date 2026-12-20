@@ -17,7 +17,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
         width={400}
         height={250}
         className="h-48 w-full object-cover"
-      />notepad src/components/PropertyCard.tsx
+      />
 
       <div className="p-4">
         <h3 className="text-xl font-semibold">
